@@ -1,6 +1,6 @@
 # Olá
 
-Cirurgião-dentista em Brasília-DF. Desenvolvo software para saúde e para pequenos negócios: sites, automação, dados e sistemas internos.
+Administrador e gestor na área da saúde em Brasília-DF, graduando em Odontologia. Trabalho com marketing digital (anúncios, sites, Google Meu Negócio e SEO) e sou desenvolvedor júnior: sites, automações, dados e sistemas internos.
 
 **Back-end e dados**
 
@@ -31,6 +31,7 @@ Cirurgião-dentista em Brasília-DF. Desenvolvo software para saúde e para pequ
 
 | Tipo de solução | Exemplos | Stack |
 | --- | --- | --- |
+| Marketing digital | Campanhas no Google Ads e Meta Ads, perfil no Google Meu Negócio, SEO local e mensuração de resultados | Google Ads, Meta Ads, GMN, Search Console, GA4 |
 | Sites institucionais | Sites rápidos, responsivos e otimizados para busca, com área de conteúdo editável | HTML, SCSS, JavaScript, PHP, WordPress |
 | Landing pages | Páginas de campanha com formulário, rastreamento de conversão e integração com WhatsApp | HTML, CSS, JavaScript |
 | Aplicações web | Interfaces interativas que funcionam no celular e offline (PWA) | React, TypeScript, Vite |
@@ -43,6 +44,6 @@ Cirurgião-dentista em Brasília-DF. Desenvolvo software para saúde e para pequ
 ## Como trabalho
 
 - Dado sensível fica com quem é dono dele: nada de dado pessoal ou de saúde em repositório.
-- LGPD e normas do conselho profissional tratadas como requisito.
+- LGPD e normas de publicidade em saúde tratadas como requisito.
 - Código privado por padrão.
 - Documentação e interface em português do Brasil.
