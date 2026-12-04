@@ -1,6 +1,6 @@
 # Olá
 
-Administrador e gestor na área da saúde em Brasília-DF, graduando em Odontologia. Trabalho com marketing digital (anúncios, sites, Google Meu Negócio e SEO) e sou desenvolvedor júnior: sites, automações, dados e sistemas internos.
+Administrador e gestor na área da saúde em Brasília-DF, graduando em Odontologia. Marketing digital (anúncios, sites, Google Meu Negócio e SEO) e sou desenvolvedor júnior: sites, automações, dados e sistemas internos para área de saúde e gestão imobiliária.
 
 **Back-end e dados**
 
